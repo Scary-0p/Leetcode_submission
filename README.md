@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/Scary-0p/Leetcode_submission/tree/main/0242-valid-anagram/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1357-apply-discount-every-n-orders/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/2747-count-zero-request-servers/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Easy/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -22,6 +23,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0049-group-anagrams](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/Scary-0p/Leetcode_submission/tree/main/0242-valid-anagram/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Easy/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Easy/2409-count-days-spent-together/) | Easy |
@@ -35,6 +37,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0049-group-anagrams](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/Scary-0p/Leetcode_submission/tree/main/0242-valid-anagram/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/2747-count-zero-request-servers/) | Medium |
@@ -64,6 +67,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0049-group-anagrams](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/0049-group-anagrams/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1357-apply-discount-every-n-orders/) | Medium |
@@ -158,6 +162,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Hard/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
@@ -198,6 +203,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -206,6 +212,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Scary-0p/Leetcode_submission/tree/main/LeetCode/Medium/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
